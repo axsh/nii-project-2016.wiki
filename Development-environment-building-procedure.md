@@ -53,3 +53,12 @@ user	10m1.479s
 sys	1m58.108s
 [k-oyakata@phys024 nii-project-2016]$ 
 ```
+
+# quick rebuild
+```
+$ ./vmdir/kvm-kill.sh
+$ rm ./vmdir/*raw
+$ rm notebooks/ bin/ -fr ; git reset --hard # Optional!
+$ time ./build-nii.sh 
+```
+(takes 3-5 minutes)
