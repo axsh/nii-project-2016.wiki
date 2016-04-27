@@ -64,7 +64,8 @@ $ time ./build-nii.sh
 (takes 3-5 minutes)
 
 # to rsync edits out to github on baremetal
-
+```
 $ ./notebooks-sync fromvm
 $ git add ./notebooks/filename
 $ git commit -m 'Changed filename.....'
+```
