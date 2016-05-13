@@ -72,7 +72,7 @@ $ git commit -m 'Changed filename.....'
 
 # jupyter process restart
 
-crash log
+/var/log/jupyter.log
 ```
 [I 15:44:50.975 NotebookApp] Saving file at /1-introduction.ipynb
 [I 15:46:50.981 NotebookApp] Saving file at /1-introduction.ipynb
