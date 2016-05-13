@@ -69,3 +69,17 @@ $ ./notebooks-sync fromvm
 $ git add ./notebooks/filename
 $ git commit -m 'Changed filename.....'
 ```
+
+# jupyter process restart
+
+crash log
+```
+[I 15:44:50.975 NotebookApp] Saving file at /1-introduction.ipynb
+[I 15:46:50.981 NotebookApp] Saving file at /1-introduction.ipynb
+Assertion failed: pfd.revents & POLLIN (src/signaler.cpp:239)
+```
+
+restart command
+```
+$ sudo bash /etc/rc.local
+```
